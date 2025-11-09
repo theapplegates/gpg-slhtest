@@ -1,0 +1,7 @@
+Dear Colleagues,
+
+This is a test message demonstrating SLH-DSA-256s signatures,
+a post-quantum cryptographic algorithm.
+
+Best regards,
+Paul Applegate
